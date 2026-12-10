@@ -35,7 +35,7 @@
     "@semantic-release/git": "11.0.1",
     "@typescript-eslint/parser": "8.74.0",
     "eslint": "9.39.5",
-    "semantic-release": "25.0.9"
+    "semantic-release": "26.0.1"
   },
   "peerDependencies": {
     "eslint": "^9.0.0"
