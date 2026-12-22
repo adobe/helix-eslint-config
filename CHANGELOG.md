@@ -1,3 +1,10 @@
+## [3.0.36](https://github.com/adobe/helix-eslint-config/compare/v3.0.35...v3.0.36) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update dependency globals to v17.15.0 ([#284](https://github.com/adobe/helix-eslint-config/issues/284)) ([0ce0969](https://github.com/adobe/helix-eslint-config/commit/0ce0969d8caf8b7ab5edbd783294ed6a6eb14bc6))
+
 ## [3.0.35](https://github.com/adobe/helix-eslint-config/compare/v3.0.34...v3.0.35) (2026-11-17)
 
 
